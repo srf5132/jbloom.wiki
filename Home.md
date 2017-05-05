@@ -2,12 +2,12 @@ The pages of this wiki contain the javadoc information for the major classes in 
 
 The class layout is as follows:
 
-jbloom.core
+* jbloom.core
 
-    [BloomFilter](https://github.com/srf5132/jbloom/wiki/BloomFilter)
+  * [BloomFilter](https://github.com/srf5132/jbloom/wiki/BloomFilter)
 
-    [DynamicBloomFilter](https://github.com/srf5132/jbloom/wiki/DynamicBloomFilter)
+  * [DynamicBloomFilter](https://github.com/srf5132/jbloom/wiki/DynamicBloomFilter)
 
-jbloom.util
+* jbloom.util
 
-    [HashFn](https://github.com/srf5132/jbloom/wiki/HashFn)
+  * [HashFn](https://github.com/srf5132/jbloom/wiki/HashFn)
