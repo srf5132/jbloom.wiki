@@ -1,5 +1,3 @@
-# Documentation
-
 ## `public BloomFilter(int capacity, double error_rate) throws NoSuchAlgorithmException`
 
 Creates a standard BloomFilter object
