@@ -1,10 +1,6 @@
-A Bloom Filter is a probabilistic data structure that utilizes
-hashing algorithms to create a representation of a set.
-It can't produce a false negative but it has some controllable
-chance of producing a false positive because of the nature
-of finite hashes and finite bit vectors. This implementation is based
-on the dynamic-pybloom library from python (https://github.com/srf5132/dynamic-pybloom),
-and is interoperable with it through the toString and fromString methods
+## `public class BloomFilter`
+
+A Bloom Filter is a probabilistic data structure that utilizes hashing algorithms to create a representation of a set. It can't produce a false negative but it has some controllable chance of producing a false positive because of the nature of finite hashes and finite bit vectors. This implementation is based on the dynamic-pybloom library from python (https://github.com/srf5132/dynamic-pybloom), and is interoperable with it through the toString and fromString methods
 
 ## `public BloomFilter(int capacity, double error_rate) throws NoSuchAlgorithmException`
 
@@ -96,4 +92,4 @@ UnStringify a Stringified bloom filter s Used to import from python
 
  * **Parameters:** `s` — 
  * **Returns:** Bloom filter from that string
- * **Exceptions:** `NoSuchAlgorithmException` —
+ * **Exceptions:** `NoSuchAlgorithmException` — 
