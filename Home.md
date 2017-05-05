@@ -1,1 +1,1 @@
-Welcome to the jbloom wiki!
+The pages of this wiki contain the javadoc information for the major classes in this project.
